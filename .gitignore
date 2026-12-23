@@ -1,0 +1,27 @@
+# Working files kept out of the published site
+assets/img/src/
+references/
+CONTENT-TO-CONFIRM.md
+
+# Images no page uses
+
+assets/img/afef-logo.png
+assets/img/communities-leaf-plate.jpg
+assets/img/communities-leaf-plate.webp
+assets/img/grassroots-mapping.jpg
+assets/img/hero-women-field-1200.jpg
+assets/img/hero-women-jharkhand-1200.webp
+assets/img/hero-women-jharkhand.jpg
+assets/img/hero-women-jharkhand.webp
+assets/img/impact-land.jpg
+assets/img/impact-land.webp
+assets/img/plantation.jpg
+assets/img/seeds-in-hands.jpg
+assets/img/seeds-in-hands.webp
+assets/img/stock_sheet.jpg
+assets/img/water-landscape.jpg
+assets/img/water-pond-woman.jpg
+
+.vercel
+.DS_Store
+Thumbs.db
