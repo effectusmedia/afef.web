@@ -3275,7 +3275,7 @@ body:has(.visit) > .site-footer { width: 100%; }
 }
 /* Home banner, wide screens: the hands sit in the middle, with the floor behind the headline */
 @media (min-width: 1025px), (orientation: landscape) {
-  .hero:not(.hero--page) .hero__media img { object-position: 50% 50%; }
+  .hero:not(.hero--page) .hero__media img { object-position: 50% 35%; }
 }
 /* Home banner shading for the stacked-hands photo: a little darker behind the headline and, on phones and tablets, behind the logo */
 @media (min-width: 1025px) and (min-height: 501px), (orientation: landscape) and (min-height: 501px) {
