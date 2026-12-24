@@ -3256,3 +3256,20 @@ body:has(.visit) > .site-footer { width: 100%; }
 }
 /* Home sits in the hamburger menu only; on desktop the logo leads home */
 @media (min-width: 881px) { .nav__home { display: none; } }
+/* Home banner: lighter shading, so the hands stay bright; darkest only behind the headline and the menu */
+@media not all and (orientation: landscape) and (max-height: 500px) {
+  .hero:not(.hero--page) .hero__frame::before {
+    background:
+      linear-gradient(to bottom, rgba(30, 30, 30, 0.45) 0%, rgba(30, 30, 30, 0) 18%),
+      linear-gradient(to top, rgba(30, 30, 30, 0.8) 0%, rgba(30, 30, 30, 0.42) 32%, rgba(30, 30, 30, 0) 52%),
+      linear-gradient(to right, rgba(30, 30, 30, 0.3) 0%, rgba(30, 30, 30, 0) 50%);
+  }
+}
+/* Small phones: the headline takes four lines, so the shading behind it reaches a little higher */
+@media (max-width: 480px) and (orientation: portrait) {
+  .hero:not(.hero--page) .hero__frame::before {
+    background:
+      linear-gradient(to bottom, rgba(30, 30, 30, 0.45) 0%, rgba(30, 30, 30, 0) 18%),
+      linear-gradient(to top, rgba(30, 30, 30, 0.8) 0%, rgba(30, 30, 30, 0.52) 40%, rgba(30, 30, 30, 0) 62%);
+  }
+}
