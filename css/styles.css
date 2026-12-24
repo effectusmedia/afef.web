@@ -3245,3 +3245,12 @@ body:has(.visit) > .site-footer { width: 100%; }
 @media (max-width: 720px) { .hero h1 br { display: inline; } }
 /* Work, Children photo: the four children stay whole and centred in the near-square frame */
 #children .theme__photo1 img { object-position: 38% 50%; }
+/* Phone held sideways: the Home headline sits higher over the bright hands, so the shading reaches further up */
+@media (orientation: landscape) and (max-height: 500px) {
+  .hero:not(.hero--page) .hero__frame::before {
+    background:
+      linear-gradient(to bottom, rgba(30, 30, 30, 0.45) 0%, rgba(30, 30, 30, 0) 30%),
+      linear-gradient(to top, rgba(30, 30, 30, 0.82) 0%, rgba(30, 30, 30, 0.45) 55%, rgba(30, 30, 30, 0.05) 85%),
+      linear-gradient(to right, rgba(30, 30, 30, 0.5) 0%, rgba(30, 30, 30, 0) 75%);
+  }
+}
