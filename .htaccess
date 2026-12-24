@@ -1,0 +1,21 @@
+# Clean URLs: /our-work instead of /our-work.html, / instead of /index.html
+DirectoryIndex index.html
+Options -MultiViews
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# Send old .html addresses to the clean ones
+RewriteCond %{THE_REQUEST} \s/+index(\.html)?[\s?] [NC]
+RewriteRule ^index(\.html)?$ / [R=301,L,NC]
+RewriteCond %{THE_REQUEST} \s/+[^\s?]+\.html[\s?] [NC]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^(.+)\.html$ /$1 [R=301,L,NC]
+
+# Serve the matching .html file for a clean address
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([^/.]+)$ /$1.html [L]
+</IfModule>
