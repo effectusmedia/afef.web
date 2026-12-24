@@ -3273,3 +3273,23 @@ body:has(.visit) > .site-footer { width: 100%; }
       linear-gradient(to top, rgba(30, 30, 30, 0.8) 0%, rgba(30, 30, 30, 0.52) 40%, rgba(30, 30, 30, 0) 62%);
   }
 }
+/* Home banner, wide screens: keeps the top of the ring of hands in view */
+@media (min-width: 1025px), (orientation: landscape) {
+  .hero:not(.hero--page) .hero__media img { object-position: 50% 14%; }
+}
+/* Home banner shading for the linked-hands photo: a little darker behind the headline and, on phones and tablets, behind the logo */
+@media (min-width: 1025px) and (min-height: 501px), (orientation: landscape) and (min-height: 501px) {
+  .hero:not(.hero--page) .hero__frame::before {
+    background:
+      linear-gradient(to bottom, rgba(30, 30, 30, 0.45) 0%, rgba(30, 30, 30, 0) 18%),
+      linear-gradient(to top, rgba(30, 30, 30, 0.8) 0%, rgba(30, 30, 30, 0.5) 32%, rgba(30, 30, 30, 0) 54%),
+      linear-gradient(to right, rgba(30, 30, 30, 0.3) 0%, rgba(30, 30, 30, 0) 50%);
+  }
+}
+@media (max-width: 1024px) and (orientation: portrait) {
+  .hero:not(.hero--page) .hero__frame::before {
+    background:
+      linear-gradient(to bottom, rgba(30, 30, 30, 0.72) 0%, rgba(30, 30, 30, 0.6) 9%, rgba(30, 30, 30, 0) 22%),
+      linear-gradient(to top, rgba(30, 30, 30, 0.8) 0%, rgba(30, 30, 30, 0.45) 36%, rgba(30, 30, 30, 0) 56%);
+  }
+}
