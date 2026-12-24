@@ -3273,9 +3273,9 @@ body:has(.visit) > .site-footer { width: 100%; }
       linear-gradient(to top, rgba(30, 30, 30, 0.8) 0%, rgba(30, 30, 30, 0.52) 40%, rgba(30, 30, 30, 0) 62%);
   }
 }
-/* Home banner, wide screens: the floor stays behind the headline, the hands to its right */
+/* Home banner, wide screens: the hands sit in the middle, with the floor behind the headline */
 @media (min-width: 1025px), (orientation: landscape) {
-  .hero:not(.hero--page) .hero__media img { object-position: 0% 40%; }
+  .hero:not(.hero--page) .hero__media img { object-position: 50% 50%; }
 }
 /* Home banner shading for the stacked-hands photo: a little darker behind the headline and, on phones and tablets, behind the logo */
 @media (min-width: 1025px) and (min-height: 501px), (orientation: landscape) and (min-height: 501px) {
@@ -3301,9 +3301,8 @@ body:has(.visit) > .site-footer { width: 100%; }
       linear-gradient(to top, rgba(30, 30, 30, 0.8) 0%, rgba(30, 30, 30, 0.55) 40%, rgba(30, 30, 30, 0) 60%);
   }
 }
-/* Squarer landscape screens (tablets held sideways): the hands move back towards the centre, and the menu gets a little more shading */
+/* Squarer landscape screens (tablets held sideways): the menu gets a little more shading */
 @media (orientation: landscape) and (max-aspect-ratio: 3/2) {
-  .hero:not(.hero--page) .hero__media img { object-position: 35% 40%; }
   .hero:not(.hero--page) .hero__frame::before {
     background:
       linear-gradient(to bottom, rgba(30, 30, 30, 0.72) 0%, rgba(30, 30, 30, 0.6) 8%, rgba(30, 30, 30, 0) 22%),
