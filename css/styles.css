@@ -3251,3 +3251,5 @@ body:has(.visit) > .site-footer { width: 100%; }
       linear-gradient(to right, rgba(30, 30, 30, 0.5) 0%, rgba(30, 30, 30, 0.2) 100%);
   }
 }
+/* Work, Children photo: the four children stay whole and centred in the near-square frame */
+#children .theme__photo1 img { object-position: 38% 50%; }
