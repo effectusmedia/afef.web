@@ -2611,10 +2611,10 @@ html.is-booting .boot {
 .strip--in-statement { margin-top: calc(var(--sp-64) + var(--sp-32)); }
 @media (max-width: 720px) { .strip--in-statement { margin-top: var(--sp-64); } }
 
-/* 100. Home hero: balanced headline, photo nudged slightly right on desktop */
+/* 100. Home hero: balanced headline, photo moved left so the linked hands sit near the centre */
 .hero:not(.hero--page) h1 { max-width: 24ch; text-wrap: balance; }
 @media (min-width: 721px) {
-  .hero:not(.hero--page) .hero__media img { width: calc(100% + 64px); max-width: none; object-position: 0% 50%; }
+  .hero:not(.hero--page) .hero__media img { width: 108%; max-width: none; margin-left: -8%; object-position: 50% 50%; }
 }
 
 /* 101. Work themes: each photo opens out like a card as it comes into view, then the text follows */
@@ -2815,7 +2815,7 @@ html.is-booting .boot {
 /* 118. Phones and upright tablets: heroes use their own upright crop, so people are whole and the photo stays sharp */
 @media (max-width: 1024px) and (orientation: portrait) {
   .hero--page .hero__media img[src*="work-hero"] { object-position: 42% 100%; }
-  .hero:not(.hero--page) .hero__media img { object-position: 45% 50%; }
+  .hero:not(.hero--page) .hero__media img { width: 100%; margin-left: 0; object-position: 50% 50%; }
 }
 
 /* 119. Phones: the contact photo shows the group clearly, with the mission line on the dark area under them */
@@ -3243,3 +3243,11 @@ body:has(.visit) > .site-footer { width: 100%; }
 }
 /* Each sentence of the headline starts on its own line on phones too */
 @media (max-width: 720px) { .hero h1 br { display: inline; } }
+/* Phone held sideways: the headline sits higher over the pale part of the photo, so the shading reaches further up */
+@media (orientation: landscape) and (max-height: 500px) {
+  .hero:not(.hero--page) .hero__frame::before {
+    background:
+      linear-gradient(to top, rgba(30, 30, 30, 0.82) 0%, rgba(30, 30, 30, 0.4) 60%, rgba(30, 30, 30, 0.4) 100%),
+      linear-gradient(to right, rgba(30, 30, 30, 0.5) 0%, rgba(30, 30, 30, 0.2) 100%);
+  }
+}
